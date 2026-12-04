@@ -1,0 +1,53 @@
+# Rime dictionary
+# encoding: utf-8
+#
+# 个人词库：从用户词库中筛出雾凇未收录、且多次上屏的词（dotfiles/scripts/rime-userdb-report.py 生成后人工筛选）
+# 已剔除误输入上屏的组合与普通短句，只保留专有名词、术语和固定说法
+# 用于让 GitHub 导入的设备（如紫毫）也能直接打出这些词
+
+---
+name: personal
+version: "2026-12-04"
+sort: by_weight
+...
+牢文	lao wen	1000
+泥嚎	ni hao	1000
+鸣潮	ming chao	1000
+渔舍	yu she	1000
+子智能体	zi zhi neng ti	1000
+雪球君	xue qiu jun	1000
+百京	bai jing	1000
+汐汐	xi xi	1000
+穗穗	sui sui	1000
+志仓千代丸	zhi cang qian dai wan	1000
+牢云	lao yun	1000
+荣基	rong ji	1000
+瑟图	se tu	1000
+下掉	xia diao	1000
+残星会	can xing hui	1000
+划选	hua xuan	1000
+伽罗	jia luo	1000
+静冈	jing gang	1000
+秧秧	yang yang	1000
+牢秧	lao yang	1000
+阿卡西斯	a ka xi si	1000
+彼岸天	bi an tian	1000
+笔面试	bi mian shi	1000
+春波	chun bo	1000
+千咲	qian xiao	1000
+桃旋鼬	tao xuan you	1000
+梦州	meng zhou	1000
+计院	ji yuan	1000
+挖三添一	wa san tian yi	1000
+工具调用	gong ju diao yong	1000
+工具函数	gong ju han shu	1000
+鉴权组件	jian quan zu jian	1000
+记忆重建	ji yi chong jian	1000
+模糊遮罩	mo hu zhe zhao	1000
+水印库	shui yin ku	1000
+周限额	zhou xian e	1000
+例行升级	li xing sheng ji	1000
+好的喵	hao de miao	1000
+晚安喵	wan an miao	1000
+嘶哈	si ha	1000
+哟西	yo xi	1000
