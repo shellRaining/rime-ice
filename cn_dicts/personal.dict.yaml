@@ -2,7 +2,7 @@
 # encoding: utf-8
 #
 # 个人词库：从用户词库中筛出雾凇未收录、且多次上屏的词（dotfiles/scripts/rime-userdb-report.py 生成后人工筛选）
-# 已剔除误输入上屏的组合与普通短句，只保留专有名词、术语和固定说法
+# 已剔除误输入上屏的组合、普通短句和人名，只保留专有名词、术语和固定说法
 # 用于让 GitHub 导入的设备（如紫毫）也能直接打出这些词
 
 ---
@@ -33,7 +33,6 @@ sort: by_weight
 阿卡西斯	a ka xi si	1000
 彼岸天	bi an tian	1000
 笔面试	bi mian shi	1000
-春波	chun bo	1000
 千咲	qian xiao	1000
 桃旋鼬	tao xuan you	1000
 梦州	meng zhou	1000
@@ -51,3 +50,161 @@ sort: by_weight
 晚安喵	wan an miao	1000
 嘶哈	si ha	1000
 哟西	yo xi	1000
+拆卡	chai ka	1000
+项目知识	xiang mu zhi shi	1000
+慢请求	man qing qiu	1000
+开发服务器	kai fa fu wu qi	1000
+软链	ruan lian	1000
+站会	zhan hui	1000
+模态窗	mo tai chuang	1000
+新会话	xin hui hua	1000
+群置顶	qun zhi ding	1000
+补跑	bu pao	1000
+自动下发	zi dong xia fa	1000
+封面服务	feng mian fu wu	1000
+透传	tou chuan	1000
+对话记录	dui hua ji lu	1000
+双周会	shuang zhou hui	1000
+单聊	dan liao	1000
+走查	zou cha	1000
+解冲突	jie chong tu	1000
+推荐接口	tui jian jie kou	1000
+天使用户	tian shi yong hu	1000
+漏消息	lou xiao xi	1000
+主服务	zhu fu wu	1000
+如流机器人	ru liu ji qi ren	1000
+系统提示词	xi tong ti shi ci	1000
+高优	gao you	1000
+访问码	fang wen ma	1000
+透明转发	tou ming zhuan fa	1000
+需求拆分	xu qiu chai fen	1000
+切模型	qie mo xing	1000
+吸顶	xi ding	1000
+邮箱前缀	you xiang qian zhui	1000
+无关字符	wu guan zi fu	1000
+企业机器人	qi ye ji qi ren	1000
+内搜	nei sou	1000
+父卡片	fu ka pian	1000
+看板应用	kan ban ying yong	1000
+工作产出	gong zuo chan chu	1000
+计划文档	ji hua wen dang	1000
+非研发	fei yan fa	1000
+绑卡提交	bang ka ti jiao	1000
+状态机图	zhuang tai ji tu	1000
+历史会话	li shi hui hua	1000
+如流知识库	ru liu zhi shi ku	1000
+推荐流	tui jian liu	1000
+线上发版	xian shang fa ban	1000
+新字段	xin zi duan	1000
+收菜	shou cai	1000
+测评集	ce ping ji	1000
+代码空间	dai ma kong jian	1000
+登录态	deng lu tai	1000
+迭代计划	die dai ji hua	1000
+偶现	ou xian	1000
+斜线命令	xie xian ming ling	1000
+斜杠命令	xie gang ming ling	1000
+验签	yan qian	1000
+设置页	she zhi ye	1000
+实现文档	shi xian wen dang	1000
+外部模型	wai bu mo xing	1000
+安全工单	an quan gong dan	1000
+包体积	bao ti ji	1000
+部署单	bu shu dan	1000
+根因	gen yin	1000
+浏览器工具	liu lan qi gong ju	1000
+路由库	lu you ku	1000
+落库	luo ku	1000
+无头浏览器	wu tou liu lan qi	1000
+需求澄清	xu qiu cheng qing	1000
+正式站	zheng shi zhan	1000
+自定义封面	zi ding yi feng mian	1000
+带教	dai jiao	1000
+粗筛	cu shai	1000
+单库	dan ku	1000
+动画库	dong hua ku	1000
+多仓	duo cang	1000
+号池	hao chi	1000
+横切关注点	heng qie guan zhu dian	1000
+进程树	jin cheng shu	1000
+跨端	kua duan	1000
+落盘	luo pan	1000
+蒙层	meng ceng	1000
+公开读	gong kai du	1000
+私有读	si you du	1000
+权限位	quan xian wei	1000
+深合并	shen he bing	1000
+无头组件库	wu tou zu jian ku	1000
+无头组件	wu tou zu jian	1000
+终态	zhong tai	1000
+资产文件	zi chan wen jian	1000
+作品详情页	zuo pin xiang qing ye	1000
+作品号	zuo pin hao	1000
+官方智能体	guan fang zhi neng ti	1000
+指令遵循	zhi ling zun xun	1000
+发版流程	fa ban liu cheng	1000
+分支模型	fen zhi mo xing	1000
+负载压力	fu zai ya li	1000
+卡片高度	ka pian gao du	1000
+构建速度	gou jian su du	1000
+工具名	gong ju ming	1000
+模型名	mo xing ming	1000
+测试验证点	ce shi yan zheng dian	1000
+触发时机	chu fa shi ji	1000
+测试作品	ce shi zuo pin	1000
+线上作品	xian shang zuo pin	1000
+线上数据库	xian shang shu ju ku	1000
+线上库	xian shang ku	1000
+鉴权方式	jian quan fang shi	1000
+时区设置	shi qu she zhi	1000
+述职文档	shu zhi wen dang	1000
+迁移文档	qian yi wen dang	1000
+介绍文档	jie shao wen dang	1000
+开发群	kai fa qun	1000
+回调地址	hui diao di zhi	1000
+待上线	dai shang xian	1000
+精确到人	jing que dao ren	1000
+系统横幅	xi tong heng fu	1000
+心跳机制	xin tiao ji zhi	1000
+样板代码	yang ban dai ma	1000
+有序列表	you xu lie biao	1000
+中文引号	zhong wen yin hao	1000
+直角括号	zhi jiao kuo hao	1000
+主干开发	zhu gan kai fa	1000
+远端数据库	yuan duan shu ju ku	1000
+远端文档	yuan duan wen dang	1000
+主会话	zhu hui hua	1000
+主站服务	zhu zhan fu wu	1000
+资源请求	zi yuan qing qiu	1000
+资源占用	zi yuan zhan yong	1000
+总调用量	zong diao yong liang	1000
+总览页	zong lan ye	1000
+质量效能组	zhi liang xiao neng zu	1000
+需求验证点	xu qiu yan zheng dian	1000
+验证点	yan zheng dian	1000
+新建会话	xin jian hui hua	1000
+隐藏入口	yin cang ru kou	1000
+用户答疑	yong hu da yi	1000
+用户作品	yong hu zuo pin	1000
+正式作品	zheng shi zuo pin	1000
+置顶文档	zhi ding wen dang	1000
+知识文档	zhi shi wen dang	1000
+周会文档	zhou hui wen dang	1000
+业务码	ye wu ma	1000
+预览工具	yu lan gong ju	1000
+预览框	yu lan kuang	1000
+渲染失败	xuan ran shi bai	1000
+巡检时间	xun jian shi jian	1000
+熄屏时间	xi ping shi jian	1000
+形变效果	xing bian xiao guo	1000
+音效提醒	yin xiao ti xing	1000
+消息数量	xiao xi shu liang	1000
+小型需求	xiao xing xu qiu	1000
+协作流程	xie zuo liu cheng	1000
+依赖版本	yi lai ban ben	1000
+模型能力	mo xing neng li	1000
+切换模型	qie huan mo xing	1000
+对话区域	dui hua qu yu	1000
+对话页面	dui hua ye mian	1000
+中间对话	zhong jian dui hua	1000
+封面生成	feng mian sheng cheng	1000
